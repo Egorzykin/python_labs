@@ -11,7 +11,8 @@ def linear_search(nums, x) -> int:
         if nums[i] == x:
             return i
     return -1
-
+100 10
+200
 
 def binary_search(sorted_nums, x) -> int:
     """
