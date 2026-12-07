@@ -1,6 +1,7 @@
 # ЛР9 - «База данных» на CSV: CRUD-функции над students.csv и CLI
 ## Задание A - Хранилище и CRUD (group.py)
 Модуль работает с CSV-файлом как с простейшей базой данных студентов.
+
 ensure_storage(path) создаёт файл с заголовком fio,birthdate,group,gpa (и недостающие папки), если его ещё нет
 ```python
 def ensure_storage(path: str | Path) -> None:
